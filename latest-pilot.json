@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/tmiller281/tavinda-calibration-releases/releases/download/v0.2.1/TavindaCalibration-Setup-0.2.1.exe",
-  "sha256": "17bfcfbd9882349cb5ce5a81607b23226684d109292874fc216b507895d861e7",
-  "notes": "Fixed: nothing changes for users; this version checks that updates install by themselves. Not fixed yet (known): not tried with the real receipt printer or the real Pill and splitter; printing runs from the background service, so a printer added only for one Windows user may not be found; no upload to the platform yet (use the export).",
+  "version": "0.2.2",
+  "url": "https://github.com/tavinda/tavinda-calibration-releases/releases/download/v0.2.2/TavindaCalibration-Setup-0.2.2.exe",
+  "sha256": "0496c0289655e570503fbf17af03fc3806f37bdd102538a00df9ba73137f6d6f",
+  "notes": "Fixed: updates now come from the new Tavinda download address; nothing changes for you. Not fixed yet (known): not tried with the real receipt printer or the real Pill and splitter; printing runs from the background service, so a printer added only for one Windows user may not be found; no upload to the platform yet (use the export).",
   "min_version": "0.0.0",
-  "signature": "wXFiCDn/GFkylQrMmSYxHZJer8rnX/Q9IjHi/Buv9MGSqHv33ILER8XNZflIpFvBpqQZTFnmL5nn60EvG+1pAw=="
+  "signature": "uMld7+4YkwixXSKRwzJGPVQq8bFEWy0/hxv2QZheh0HsVKVybXiHtbtBJuq60vOZ0VFhTKC3YJe11d9xg9/dAg=="
 }
